@@ -1,0 +1,2946 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products source="jampedals.com" generated="2026-11-26T13:45:47Z" count="327">
+  <item>
+    <sku>JAM-WFB_BLEM</sku>
+    <supplier_sku>WFB_BLEM</supplier_sku>
+    <title>Waterfall Bass B-Stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>279.00</regular_price>
+    <current_price>239.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPLB-"Eye-in-the-Sky"</sku>
+    <supplier_sku>FPLB "Eye in the Sky"</supplier_sku>
+    <title>"Eye in the Sky" Black Fuzz Phrase LTD</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>689.00</regular_price>
+    <current_price>689.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD-"Lady-Eye"</sku>
+    <supplier_sku>TD "Lady Eye"</supplier_sku>
+    <title>“Lady Eye” Tubedreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM-"Monterey"</sku>
+    <supplier_sku>HM "Monterey"</supplier_sku>
+    <title>"Monterey" Harmonious Monk</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT-LTD-"Monterey"</sku>
+    <supplier_sku>RT LTD "Monterey"</supplier_sku>
+    <title>“Monterey” Rattler ltd</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>539.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV-"Monterey"</sku>
+    <supplier_sku>RV "Monterey"</supplier_sku>
+    <title>"Monterey" RetroVibe mk.4</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>458.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DS-"Shards"</sku>
+    <supplier_sku>DS "Shards"</supplier_sku>
+    <title>“Shards” Dyna-ssoR</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL-"Flavours"</sku>
+    <supplier_sku>DL "Flavours"</supplier_sku>
+    <title>“Flavours” Delay Llama mk.3</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL-"Frozen"</sku>
+    <supplier_sku>DL "Frozen"</supplier_sku>
+    <title>“Frozen” Delay Llama mk.3</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-"Dala-Supreme"</sku>
+    <supplier_sku>DD "Dala Supreme"</supplier_sku>
+    <title>“Dala Supreme” Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF-"Pointilismus"</sku>
+    <supplier_sku>WF "Pointilismus"</supplier_sku>
+    <title>“Pointilismus” WaterFall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DS-"Skeletal"</sku>
+    <supplier_sku>DS "Skeletal"</supplier_sku>
+    <title>“Skeletal” Dyna-ssoR</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-"Fluer"</sku>
+    <supplier_sku>CH "Fluer"</supplier_sku>
+    <title>“Fluer” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-PF-"Neon-Nights"</sku>
+    <supplier_sku>PF "Neon Nights"</supplier_sku>
+    <title>“Neon Nights” Pink Flow</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>1049.00</regular_price>
+    <current_price>891.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM-"SubLime"</sku>
+    <supplier_sku>HM "SubLime"</supplier_sku>
+    <title>"SubLime" Harmonious Monk</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL-ACH</sku>
+    <supplier_sku>DL ACH</supplier_sku>
+    <title>“Achenbach” Delay Llama mk.3</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RTLTD_Inspector-Claws-o</sku>
+    <supplier_sku>RTLTD_Inspector Claws-o</supplier_sku>
+    <title>“Inspector Claws-o” Rattler ltd</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>539.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-FP-LTD</sku>
+    <supplier_sku>FP LTD</supplier_sku>
+    <title>Fuzz Phrase ltd</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>0.00</regular_price>
+    <current_price>0.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC-LTD</sku>
+    <supplier_sku>OC LTD</supplier_sku>
+    <title>Octaurus ltd</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>0.00</regular_price>
+    <current_price>0.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RS-LTD</sku>
+    <supplier_sku>RS LTD</supplier_sku>
+    <title>Rooster ltd</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>0.00</regular_price>
+    <current_price>0.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-OCN_BLEM</sku>
+    <supplier_sku>OCN_BLEM</supplier_sku>
+    <title>Octaurus NOS B-Stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>289.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-WH-ACH</sku>
+    <supplier_sku>WH ACH</supplier_sku>
+    <title>“Achenbach” Wahcko</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>499.00</regular_price>
+    <current_price>424.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD-“Astronaut-y”</sku>
+    <supplier_sku>TD “Astronaut-y”</supplier_sku>
+    <title>“Astronaut-y” Tubedreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD-“Blood-Spatter”</sku>
+    <supplier_sku>TD “Blood Spatter”</supplier_sku>
+    <title>“Blood Spatter” Tubedreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD-“Celestial-Window”</sku>
+    <supplier_sku>TD “Celestial Window”</supplier_sku>
+    <title>“Celestial Window” Tubedreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD-“Monterey”</sku>
+    <supplier_sku>TD “Monterey”</supplier_sku>
+    <title>“Monterey” Tubedreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WH2</sku>
+    <supplier_sku>WH2</supplier_sku>
+    <title>Wahcko</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>379.00</regular_price>
+    <current_price>322.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RPB-ACH</sku>
+    <supplier_sku>RPB ACH</supplier_sku>
+    <title>“Achenbach” Ripple Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RPB-“Relic”</sku>
+    <supplier_sku>RPB “Relic”</supplier_sku>
+    <title>“Relic” Ripple Bass</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RTLTD_Lizard-Cream</sku>
+    <supplier_sku>RTLTD_Lizard Cream</supplier_sku>
+    <title>“Lizard Cream” Rattler ltd</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>539.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TAD</sku>
+    <supplier_sku>TAD</supplier_sku>
+    <title>Tiny Amp Destroyer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RM-"Relic"</sku>
+    <supplier_sku>RM "Relic"</supplier_sku>
+    <title>“Relic” Red Muck</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RTB-"Relic"</sku>
+    <supplier_sku>RTB "Relic"</supplier_sku>
+    <title>“Relic” Rattler Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT2-"Relic"</sku>
+    <supplier_sku>RT2 "Relic"</supplier_sku>
+    <title>“Relic” Rattler</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RMB-“Relic”</sku>
+    <supplier_sku>RMB “Relic”</supplier_sku>
+    <title>“Relic” Red Muck Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHHM_S</sku>
+    <supplier_sku>TSHHM_S</supplier_sku>
+    <title>Harmonious Monk (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHHM_M</sku>
+    <supplier_sku>TSHHM_M</supplier_sku>
+    <title>Harmonious Monk (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHHM_L</sku>
+    <supplier_sku>TSHHM_L</supplier_sku>
+    <title>Harmonious Monk (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHHM_XL</sku>
+    <supplier_sku>TSHHM_XL</supplier_sku>
+    <title>Harmonious Monk (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHHM_2XL</sku>
+    <supplier_sku>TSHHM_2XL</supplier_sku>
+    <title>Harmonious Monk (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRM_S</sku>
+    <supplier_sku>TSHRM_S</supplier_sku>
+    <title>Red Muck (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRM_M</sku>
+    <supplier_sku>TSHRM_M</supplier_sku>
+    <title>Red Muck (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRM_L</sku>
+    <supplier_sku>TSHRM_L</supplier_sku>
+    <title>Red Muck (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRM_XL</sku>
+    <supplier_sku>TSHRM_XL</supplier_sku>
+    <title>Red Muck (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRM_2XL</sku>
+    <supplier_sku>TSHRM_2XL</supplier_sku>
+    <title>Red Muck (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_S-ACH</sku>
+    <supplier_sku>TSHRT_S ACH</supplier_sku>
+    <title>“Achenbach” Rattler / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_M-ACH</sku>
+    <supplier_sku>TSHRT_M ACH</supplier_sku>
+    <title>“Achenbach” Rattler / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_L-ACH</sku>
+    <supplier_sku>TSHRT_L ACH</supplier_sku>
+    <title>“Achenbach” Rattler / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_XL-ACH</sku>
+    <supplier_sku>TSHRT_XL ACH</supplier_sku>
+    <title>“Achenbach” Rattler / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_2XL-ACH</sku>
+    <supplier_sku>TSHRT_2XL ACH</supplier_sku>
+    <title>“Achenbach” Rattler / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT2</sku>
+    <supplier_sku>RT2</supplier_sku>
+    <title>Rattler</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT2-ACH</sku>
+    <supplier_sku>RT2 ACH</supplier_sku>
+    <title>“Achenbach” Rattler mk2.</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-BM</sku>
+    <supplier_sku>BM</supplier_sku>
+    <title>Boomster</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-BM-ACH</sku>
+    <supplier_sku>BM ACH</supplier_sku>
+    <title>“Achenbach” Boomster mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DS</sku>
+    <supplier_sku>DS</supplier_sku>
+    <title>Dyna-ssoR</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>229.00</regular_price>
+    <current_price>194.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DS-ACH</sku>
+    <supplier_sku>DS ACH</supplier_sku>
+    <title>“Achenbach” Dyna-ssoR</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD2</sku>
+    <supplier_sku>TD2</supplier_sku>
+    <title>TubeDreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-LD</sku>
+    <supplier_sku>LD</supplier_sku>
+    <title>Lucydreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-LD-ACH</sku>
+    <supplier_sku>LD ACH</supplier_sku>
+    <title>“Achenbach” Lucydreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD</sku>
+    <supplier_sku>DD</supplier_sku>
+    <title>Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-ACH</sku>
+    <supplier_sku>DD ACH</supplier_sku>
+    <title>“Achenbach” Double Dreamer</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT-LTD</sku>
+    <supplier_sku>RT LTD</supplier_sku>
+    <title>Rattler ltd</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>449.00</regular_price>
+    <current_price>449.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT-LTD-ACH</sku>
+    <supplier_sku>RT LTD ACH</supplier_sku>
+    <title>“Achenbach” Rattler ltd</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>539.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RM</sku>
+    <supplier_sku>RM</supplier_sku>
+    <title>Red Muck</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RM-ACH</sku>
+    <supplier_sku>RM ACH</supplier_sku>
+    <title>“Achenbach” Red Muck</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-PF</sku>
+    <supplier_sku>PF</supplier_sku>
+    <title>Pink Flow</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>899.00</regular_price>
+    <current_price>764.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-LDB</sku>
+    <supplier_sku>LDB</supplier_sku>
+    <title>LucyDreamer Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RTB2</sku>
+    <supplier_sku>RTB2</supplier_sku>
+    <title>Rattler Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RTB2-ACH</sku>
+    <supplier_sku>RTB2 ACH</supplier_sku>
+    <title>“Achenbach” Rattler Bass mk.2</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RMB</sku>
+    <supplier_sku>RMB</supplier_sku>
+    <title>Red Muck Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RMB-ACH</sku>
+    <supplier_sku>RMB ACH</supplier_sku>
+    <title>“Achenbach” Red Muck Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RMB_BLEM</sku>
+    <supplier_sku>RMB_BLEM</supplier_sku>
+    <title>Red Muck Bass B-Stock (Mislabeled)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>234.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS</sku>
+    <supplier_sku>FPS</supplier_sku>
+    <title>Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-KN</sku>
+    <supplier_sku>KN</supplier_sku>
+    <title>Koch Ness Monster</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>799.00</regular_price>
+    <current_price>679.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-KNS</sku>
+    <supplier_sku>KNS</supplier_sku>
+    <title>Koch Ness Monster Supreme</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>2299.00</regular_price>
+    <current_price>2299.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM2</sku>
+    <supplier_sku>HM2</supplier_sku>
+    <title>Harmonious Monk</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>299.00</regular_price>
+    <current_price>254.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL</sku>
+    <supplier_sku>DL</supplier_sku>
+    <title>Delay Llama</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>299.00</regular_price>
+    <current_price>254.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DLX</sku>
+    <supplier_sku>DLX</supplier_sku>
+    <title>Delay Llama Xtreme</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>399.00</regular_price>
+    <current_price>339.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DLX-ACH_MONO</sku>
+    <supplier_sku>DLX ACH_MONO</supplier_sku>
+    <title>“Achenbach monohead” Delay Llama XTREME</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>499.00</regular_price>
+    <current_price>424.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-CTRL</sku>
+    <supplier_sku>CTRL</supplier_sku>
+    <title>CTRL BOX</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>129.00</regular_price>
+    <current_price>109.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF</sku>
+    <supplier_sku>WF</supplier_sku>
+    <title>WaterFall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>279.00</regular_price>
+    <current_price>237.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF-ACH</sku>
+    <supplier_sku>WF ACH</supplier_sku>
+    <title>“Achenbach” WaterFall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RP</sku>
+    <supplier_sku>RP</supplier_sku>
+    <title>Ripple</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>229.00</regular_price>
+    <current_price>194.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RP-ACH</sku>
+    <supplier_sku>RP ACH</supplier_sku>
+    <title>“Achenbach” Ripple</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV4</sku>
+    <supplier_sku>RV4</supplier_sku>
+    <title>RetroVibe</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>449.00</regular_price>
+    <current_price>381.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH</sku>
+    <supplier_sku>CH</supplier_sku>
+    <title>Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>229.00</regular_price>
+    <current_price>194.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-ACH</sku>
+    <supplier_sku>CH ACH</supplier_sku>
+    <title>“Achenbach” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER</sku>
+    <supplier_sku>ER</supplier_sku>
+    <title>Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER-ACH</sku>
+    <supplier_sku>ER ACH</supplier_sku>
+    <title>“Achenbach” Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-SG</sku>
+    <supplier_sku>SG</supplier_sku>
+    <title>Seagull</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>229.00</regular_price>
+    <current_price>194.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-LDB-ACH</sku>
+    <supplier_sku>LDB ACH</supplier_sku>
+    <title>“Achenbach” Lucydreamer Bass</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WFB</sku>
+    <supplier_sku>WFB</supplier_sku>
+    <title>WaterFall Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>279.00</regular_price>
+    <current_price>237.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-WFB-ACH</sku>
+    <supplier_sku>WFB ACH</supplier_sku>
+    <title>“Achenbach” WaterFall Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-HMF_MP</sku>
+    <supplier_sku>HMF_MP</supplier_sku>
+    <title>“Harmonious Fall” multi pedal</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>559.00</regular_price>
+    <current_price>475.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHREDJ_S</sku>
+    <supplier_sku>TSHREDJ_S</supplier_sku>
+    <title>Red Jungle (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHREDJ_M</sku>
+    <supplier_sku>TSHREDJ_M</supplier_sku>
+    <title>Red Jungle (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHREDJ_L</sku>
+    <supplier_sku>TSHREDJ_L</supplier_sku>
+    <title>Red Jungle (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHREDJ_XL</sku>
+    <supplier_sku>TSHREDJ_XL</supplier_sku>
+    <title>Red Jungle (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHREDJ_2XL</sku>
+    <supplier_sku>TSHREDJ_2XL</supplier_sku>
+    <title>Red Jungle (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHREDJ_3XL</sku>
+    <supplier_sku>TSHREDJ_3XL</supplier_sku>
+    <title>Red Jungle (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHORJ_S</sku>
+    <supplier_sku>TSHORJ_S</supplier_sku>
+    <title>Orange Jungle (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHORJ_M</sku>
+    <supplier_sku>TSHORJ_M</supplier_sku>
+    <title>Orange Jungle (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHORJ_L</sku>
+    <supplier_sku>TSHORJ_L</supplier_sku>
+    <title>Orange Jungle (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHORJ_XL</sku>
+    <supplier_sku>TSHORJ_XL</supplier_sku>
+    <title>Orange Jungle (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHORJ_2XL</sku>
+    <supplier_sku>TSHORJ_2XL</supplier_sku>
+    <title>Orange Jungle (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHGREYJ_S</sku>
+    <supplier_sku>TSHGREYJ_S</supplier_sku>
+    <title>Grey Jungle (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHGREYJ_M</sku>
+    <supplier_sku>TSHGREYJ_M</supplier_sku>
+    <title>Grey Jungle (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHGREYJ_L</sku>
+    <supplier_sku>TSHGREYJ_L</supplier_sku>
+    <title>Grey Jungle (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHGREYJ_XL</sku>
+    <supplier_sku>TSHGREYJ_XL</supplier_sku>
+    <title>Grey Jungle (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHGREYJ_2XL</sku>
+    <supplier_sku>TSHGREYJ_2XL</supplier_sku>
+    <title>Grey Jungle (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHGREYJ_3XL</sku>
+    <supplier_sku>TSHGREYJ_3XL</supplier_sku>
+    <title>Grey Jungle (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMOBOR_S</sku>
+    <supplier_sku>TSHJAMOBOR_S</supplier_sku>
+    <title>JAM aubergine (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMOBOR_M</sku>
+    <supplier_sku>TSHJAMOBOR_M</supplier_sku>
+    <title>JAM aubergine (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMOBOR_L</sku>
+    <supplier_sku>TSHJAMOBOR_L</supplier_sku>
+    <title>JAM aubergine (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMOBOR_XL</sku>
+    <supplier_sku>TSHJAMOBOR_XL</supplier_sku>
+    <title>JAM aubergine (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMOBOR_2XL</sku>
+    <supplier_sku>TSHJAMOBOR_2XL</supplier_sku>
+    <title>JAM aubergine (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMOBOR_3XL</sku>
+    <supplier_sku>TSHJAMOBOR_3XL</supplier_sku>
+    <title>JAM aubergine (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMMUST_S</sku>
+    <supplier_sku>TSHJAMMUST_S</supplier_sku>
+    <title>JAM mustard (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMMUST_M</sku>
+    <supplier_sku>TSHJAMMUST_M</supplier_sku>
+    <title>JAM mustard (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMMUST_L</sku>
+    <supplier_sku>TSHJAMMUST_L</supplier_sku>
+    <title>JAM mustard (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMMUST_XL</sku>
+    <supplier_sku>TSHJAMMUST_XL</supplier_sku>
+    <title>JAM mustard (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMMUST_2XL</sku>
+    <supplier_sku>TSHJAMMUST_2XL</supplier_sku>
+    <title>JAM mustard (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHJAMMUST_3XL</sku>
+    <supplier_sku>TSHJAMMUST_3XL</supplier_sku>
+    <title>JAM mustard (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWH_S</sku>
+    <supplier_sku>TSHWH_S</supplier_sku>
+    <title>Wahcko (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWH_M</sku>
+    <supplier_sku>TSHWH_M</supplier_sku>
+    <title>Wahcko (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWH_L</sku>
+    <supplier_sku>TSHWH_L</supplier_sku>
+    <title>Wahcko (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWH_XL</sku>
+    <supplier_sku>TSHWH_XL</supplier_sku>
+    <title>Wahcko (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWH_2XL</sku>
+    <supplier_sku>TSHWH_2XL</supplier_sku>
+    <title>Wahcko (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWH_3XL</sku>
+    <supplier_sku>TSHWH_3XL</supplier_sku>
+    <title>Wahcko (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRP_S</sku>
+    <supplier_sku>TSHRP_S</supplier_sku>
+    <title>Ripple (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRP_M</sku>
+    <supplier_sku>TSHRP_M</supplier_sku>
+    <title>Ripple (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRP_L</sku>
+    <supplier_sku>TSHRP_L</supplier_sku>
+    <title>Ripple (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRP_XL</sku>
+    <supplier_sku>TSHRP_XL</supplier_sku>
+    <title>Ripple (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRP_2XL</sku>
+    <supplier_sku>TSHRP_2XL</supplier_sku>
+    <title>Ripple (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRP_3XL</sku>
+    <supplier_sku>TSHRP_3XL</supplier_sku>
+    <title>Ripple (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDS_S</sku>
+    <supplier_sku>TSHDS_S</supplier_sku>
+    <title>Dyna-ssoR (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDS_M</sku>
+    <supplier_sku>TSHDS_M</supplier_sku>
+    <title>Dyna-ssoR (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDS_L</sku>
+    <supplier_sku>TSHDS_L</supplier_sku>
+    <title>Dyna-ssoR (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDS_XL</sku>
+    <supplier_sku>TSHDS_XL</supplier_sku>
+    <title>Dyna-ssoR (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDS_2XL</sku>
+    <supplier_sku>TSHDS_2XL</supplier_sku>
+    <title>Dyna-ssoR (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDS_3XL</sku>
+    <supplier_sku>TSHDS_3XL</supplier_sku>
+    <title>Dyna-ssoR (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHFP_S</sku>
+    <supplier_sku>TSHFP_S</supplier_sku>
+    <title>Fuzz Phrase (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHFP_M</sku>
+    <supplier_sku>TSHFP_M</supplier_sku>
+    <title>Fuzz Phrase (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHFP_L</sku>
+    <supplier_sku>TSHFP_L</supplier_sku>
+    <title>Fuzz Phrase (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHFP_XL</sku>
+    <supplier_sku>TSHFP_XL</supplier_sku>
+    <title>Fuzz Phrase (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHFP_2XL</sku>
+    <supplier_sku>TSHFP_2XL</supplier_sku>
+    <title>Fuzz Phrase (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHFP_3XL</sku>
+    <supplier_sku>TSHFP_3XL</supplier_sku>
+    <title>Fuzz Phrase (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_S</sku>
+    <supplier_sku>TSHRT_S</supplier_sku>
+    <title>Rattler (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_M</sku>
+    <supplier_sku>TSHRT_M</supplier_sku>
+    <title>Rattler (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_L</sku>
+    <supplier_sku>TSHRT_L</supplier_sku>
+    <title>Rattler (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_XL</sku>
+    <supplier_sku>TSHRT_XL</supplier_sku>
+    <title>Rattler (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_2XL</sku>
+    <supplier_sku>TSHRT_2XL</supplier_sku>
+    <title>Rattler (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRT_3XL</sku>
+    <supplier_sku>TSHRT_3XL</supplier_sku>
+    <title>Rattler (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXG_S</sku>
+    <supplier_sku>TSHDLXG_S</supplier_sku>
+    <title>Delay Llama XTREME grey (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXG_M</sku>
+    <supplier_sku>TSHDLXG_M</supplier_sku>
+    <title>Delay Llama XTREME grey (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXG_L</sku>
+    <supplier_sku>TSHDLXG_L</supplier_sku>
+    <title>Delay Llama XTREME grey (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXG_XL</sku>
+    <supplier_sku>TSHDLXG_XL</supplier_sku>
+    <title>Delay Llama XTREME grey (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXG_2XL</sku>
+    <supplier_sku>TSHDLXG_2XL</supplier_sku>
+    <title>Delay Llama XTREME grey (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXG_3XL</sku>
+    <supplier_sku>TSHDLXG_3XL</supplier_sku>
+    <title>Delay Llama XTREME grey (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXB_S</sku>
+    <supplier_sku>TSHDLXB_S</supplier_sku>
+    <title>Delay Llama XTREME black (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXB_L</sku>
+    <supplier_sku>TSHDLXB_L</supplier_sku>
+    <title>Delay Llama XTREME black (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXB_XL</sku>
+    <supplier_sku>TSHDLXB_XL</supplier_sku>
+    <title>Delay Llama XTREME black (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXB_2XL</sku>
+    <supplier_sku>TSHDLXB_2XL</supplier_sku>
+    <title>Delay Llama XTREME black (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDLXB_3XL</sku>
+    <supplier_sku>TSHDLXB_3XL</supplier_sku>
+    <title>Delay Llama XTREME black (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_S</sku>
+    <supplier_sku>TSHDL_S</supplier_sku>
+    <title>Delay Llama (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_M</sku>
+    <supplier_sku>TSHDL_M</supplier_sku>
+    <title>Delay Llama (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_L</sku>
+    <supplier_sku>TSHDL_L</supplier_sku>
+    <title>Delay Llama (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_XL</sku>
+    <supplier_sku>TSHDL_XL</supplier_sku>
+    <title>Delay Llama (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_2XL</sku>
+    <supplier_sku>TSHDL_2XL</supplier_sku>
+    <title>Delay Llama (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_3XL</sku>
+    <supplier_sku>TSHDL_3XL</supplier_sku>
+    <title>Delay Llama (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHPF_S</sku>
+    <supplier_sku>TSHPF_S</supplier_sku>
+    <title>Pink Flow (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHPF_M</sku>
+    <supplier_sku>TSHPF_M</supplier_sku>
+    <title>Pink Flow (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHPF_XL</sku>
+    <supplier_sku>TSHPF_XL</supplier_sku>
+    <title>Pink Flow (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHPF_2XL</sku>
+    <supplier_sku>TSHPF_2XL</supplier_sku>
+    <title>Pink Flow (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHPF_3XL</sku>
+    <supplier_sku>TSHPF_3XL</supplier_sku>
+    <title>Pink Flow (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWF_S</sku>
+    <supplier_sku>TSHWF_S</supplier_sku>
+    <title>Waterfall (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWF_M</sku>
+    <supplier_sku>TSHWF_M</supplier_sku>
+    <title>Waterfall (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWF_L</sku>
+    <supplier_sku>TSHWF_L</supplier_sku>
+    <title>Waterfall (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWF_XL</sku>
+    <supplier_sku>TSHWF_XL</supplier_sku>
+    <title>Waterfall (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWF_2XL</sku>
+    <supplier_sku>TSHWF_2XL</supplier_sku>
+    <title>Waterfall (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHWF_3XL</sku>
+    <supplier_sku>TSHWF_3XL</supplier_sku>
+    <title>Waterfall (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_S</sku>
+    <supplier_sku>TSHER_S</supplier_sku>
+    <title>Eureka! (T) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_M</sku>
+    <supplier_sku>TSHER_M</supplier_sku>
+    <title>Eureka! (T) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_L</sku>
+    <supplier_sku>TSHER_L</supplier_sku>
+    <title>Eureka! (T) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_XL</sku>
+    <supplier_sku>TSHER_XL</supplier_sku>
+    <title>Eureka! (T) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_2XL</sku>
+    <supplier_sku>TSHER_2XL</supplier_sku>
+    <title>Eureka! (T) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_3XL</sku>
+    <supplier_sku>TSHER_3XL</supplier_sku>
+    <title>Eureka! (T) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRPF_S</sku>
+    <supplier_sku>TSHRPF_S</supplier_sku>
+    <title>Ripply Fall / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRPF_M</sku>
+    <supplier_sku>TSHRPF_M</supplier_sku>
+    <title>Ripply Fall / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRPF_L</sku>
+    <supplier_sku>TSHRPF_L</supplier_sku>
+    <title>Ripply Fall / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRPF_XL</sku>
+    <supplier_sku>TSHRPF_XL</supplier_sku>
+    <title>Ripply Fall / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRPF_2XL</sku>
+    <supplier_sku>TSHRPF_2XL</supplier_sku>
+    <title>Ripply Fall / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRPF_3XL</sku>
+    <supplier_sku>TSHRPF_3XL</supplier_sku>
+    <title>Ripply Fall / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_S</sku>
+    <supplier_sku>TSHRS_S</supplier_sku>
+    <title>Rooster beige (anniversary) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_M</sku>
+    <supplier_sku>TSHRS_M</supplier_sku>
+    <title>Rooster beige (anniversary) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_L</sku>
+    <supplier_sku>TSHRS_L</supplier_sku>
+    <title>Rooster beige (anniversary) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_XL</sku>
+    <supplier_sku>TSHRS_XL</supplier_sku>
+    <title>Rooster beige (anniversary) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_2XL</sku>
+    <supplier_sku>TSHRS_2XL</supplier_sku>
+    <title>Rooster beige (anniversary) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_3XL</sku>
+    <supplier_sku>TSHRS_3XL</supplier_sku>
+    <title>Rooster beige (anniversary) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF_MUG</sku>
+    <supplier_sku>WF_MUG</supplier_sku>
+    <title>Waterfall Mug</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>15.00</regular_price>
+    <current_price>15.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-PICK</sku>
+    <supplier_sku>PICK</supplier_sku>
+    <title>10 x JAM guitar picks in pouch</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>10.00</regular_price>
+    <current_price>10.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-STICKER</sku>
+    <supplier_sku>STICKER</supplier_sku>
+    <title>Sticker collection</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>10.00</regular_price>
+    <current_price>10.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-DLX-ACH</sku>
+    <supplier_sku>DLX ACH</supplier_sku>
+    <title>“Achenbach multi-head” Delay Llama XTREME</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>499.00</regular_price>
+    <current_price>424.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS-ACH</sku>
+    <supplier_sku>FPS ACH</supplier_sku>
+    <title>“Achenbach” Fuzz Phrase Si (silicon fuzz)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM-ACH</sku>
+    <supplier_sku>HM ACH</supplier_sku>
+    <title>“Achenbach” Harmonious Monk mk.2</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNOR_S</sku>
+    <supplier_sku>TSHKNOR_S</supplier_sku>
+    <title>Koch Ness Monster (OR) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNOR_M</sku>
+    <supplier_sku>TSHKNOR_M</supplier_sku>
+    <title>Koch Ness Monster (OR) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNOR_L</sku>
+    <supplier_sku>TSHKNOR_L</supplier_sku>
+    <title>Koch Ness Monster (OR) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNOR_XL</sku>
+    <supplier_sku>TSHKNOR_XL</supplier_sku>
+    <title>Koch Ness Monster (OR) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNOR_2XL</sku>
+    <supplier_sku>TSHKNOR_2XL</supplier_sku>
+    <title>Koch Ness Monster (OR) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNOR</sku>
+    <supplier_sku>TSHKNOR</supplier_sku>
+    <title>Koch Ness Monster (OR) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNBL_S</sku>
+    <supplier_sku>TSHKNBL_S</supplier_sku>
+    <title>Koch Ness Monster (BL) / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNBL_M</sku>
+    <supplier_sku>TSHKNBL_M</supplier_sku>
+    <title>Koch Ness Monster (BL) / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNBL_L</sku>
+    <supplier_sku>TSHKNBL_L</supplier_sku>
+    <title>Koch Ness Monster (BL) / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNBL_XL</sku>
+    <supplier_sku>TSHKNBL_XL</supplier_sku>
+    <title>Koch Ness Monster (BL) / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNBL_2XL</sku>
+    <supplier_sku>TSHKNBL_2XL</supplier_sku>
+    <title>Koch Ness Monster (BL) / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHKNBL</sku>
+    <supplier_sku>TSHKNBL</supplier_sku>
+    <title>Koch Ness Monster (BL) / 3XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>25.00</regular_price>
+    <current_price>25.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-OCN</sku>
+    <supplier_sku>OCN</supplier_sku>
+    <title>Octaurus NOS</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC</sku>
+    <supplier_sku>OC</supplier_sku>
+    <title>Octaurus</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>220.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER_CS_AWMAN</sku>
+    <supplier_sku>ER_CS_AWMAN</supplier_sku>
+    <title>"Aww Man!" JLJ Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>289.00</regular_price>
+    <current_price>245.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-BM_MIDAIR</sku>
+    <supplier_sku>BM_MIDAIR</supplier_sku>
+    <title>“Mid Air” Boomster mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER_Lilac-Window_CS</sku>
+    <supplier_sku>ER_Lilac Window_CS</supplier_sku>
+    <title>“Lilac Window” Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS_Luminous_CS</sku>
+    <supplier_sku>FPS_Luminous_CS</supplier_sku>
+    <title>“Luminous” Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL-"Relic"</sku>
+    <supplier_sku>DL "Relic"</supplier_sku>
+    <title>“Relic” Delay Llama mk.3</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-BM-“Relic"</sku>
+    <supplier_sku>BM “Relic"</supplier_sku>
+    <title>“Relic” Boomster mk.2</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH_Summer-Afternoon_CS</sku>
+    <supplier_sku>CH_Summer Afternoon_CS</supplier_sku>
+    <title>“Summer Afternoon” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH_Hand-in-Hand_CS</sku>
+    <supplier_sku>CH_Hand in Hand_CS</supplier_sku>
+    <title>“Hand in Hand” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-“Relic”</sku>
+    <supplier_sku>CH “Relic”</supplier_sku>
+    <title>“Relic” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-LD-"Relic"</sku>
+    <supplier_sku>LD "Relic"</supplier_sku>
+    <title>“Relic” Lucydreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC_CS_MARBLING</sku>
+    <supplier_sku>OC_CS_MARBLING</supplier_sku>
+    <title>“Marbling” Octaurus (Standard)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-SG_CS_SENEGULL</sku>
+    <supplier_sku>SG_CS_SENEGULL</supplier_sku>
+    <title>“Senegull” Seagull</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>319.00</regular_price>
+    <current_price>271.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPLB</sku>
+    <supplier_sku>FPLB</supplier_sku>
+    <title>Black Fuzz Phrase LTD</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>599.00</regular_price>
+    <current_price>599.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC_White-Night</sku>
+    <supplier_sku>OC_White Night</supplier_sku>
+    <title>“White Night” Octaurus (Standard)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC_Bullushka</sku>
+    <supplier_sku>OC_Bullushka</supplier_sku>
+    <title>“Bullushka” Octaurus (Standard)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL_Craboid</sku>
+    <supplier_sku>DL_Craboid</supplier_sku>
+    <title>“Craboid” Delay Llama mk.3</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DLX-“Relic”</sku>
+    <supplier_sku>DLX “Relic”</supplier_sku>
+    <title>“Relic” Delay Llama XTREME</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>499.00</regular_price>
+    <current_price>424.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-“Relic”</sku>
+    <supplier_sku>DD “Relic”</supplier_sku>
+    <title>“Relic” Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DS-“Relic”</sku>
+    <supplier_sku>DS “Relic”</supplier_sku>
+    <title>“Relic” Dyna-ssoR</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER-“Relic”</sku>
+    <supplier_sku>ER “Relic”</supplier_sku>
+    <title>“Relic” Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT_Neurones</sku>
+    <supplier_sku>RT_Neurones</supplier_sku>
+    <title>“Neurones” Rattler mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS-“Relic”</sku>
+    <supplier_sku>FPS “Relic”</supplier_sku>
+    <title>“Relic” Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM-“Relic”</sku>
+    <supplier_sku>HM “Relic”</supplier_sku>
+    <title>“Relic” Harmonious Monk mk.2</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-KN_Relic</sku>
+    <supplier_sku>KN_Relic</supplier_sku>
+    <title>“Relic” Koch Ness Monster</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>1049.00</regular_price>
+    <current_price>891.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-LD_Campfire</sku>
+    <supplier_sku>LD_Campfire</supplier_sku>
+    <title>“Campfire” Lucydreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RM_White-Mountaintops</sku>
+    <supplier_sku>RM_White Mountaintops</supplier_sku>
+    <title>“White Mountaintops” Red Muck mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RM_Noufaro</sku>
+    <supplier_sku>RM_Noufaro</supplier_sku>
+    <title>“Noufaro” Red Muck mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RP-“Relic”</sku>
+    <supplier_sku>RP “Relic”</supplier_sku>
+    <title>“Relic” Ripple</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RPF_Blue-Herd</sku>
+    <supplier_sku>RPF_Blue Herd</supplier_sku>
+    <title>“Blue Herd” Ripply Fall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>479.00</regular_price>
+    <current_price>407.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-SG-“Relic”</sku>
+    <supplier_sku>SG “Relic”</supplier_sku>
+    <title>“Relic” Seagull</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>319.00</regular_price>
+    <current_price>271.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF-“Relic”</sku>
+    <supplier_sku>WF “Relic”</supplier_sku>
+    <title>“Relic” WaterFall</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CTRL-“Relic”</sku>
+    <supplier_sku>CTRL “Relic”</supplier_sku>
+    <title>“Relic” CTRL BOX</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>219.00</regular_price>
+    <current_price>186.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC_Ultron</sku>
+    <supplier_sku>OC_Ultron</supplier_sku>
+    <title>"Ultron" Octaurus NOS</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>429.00</regular_price>
+    <current_price>364.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-LDB-“Relic”</sku>
+    <supplier_sku>LDB “Relic”</supplier_sku>
+    <title>“Relic” Lucydreamer Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RMB_Brown</sku>
+    <supplier_sku>RMB_Brown</supplier_sku>
+    <title>“Brown” Red Muck Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WFB-"Relic"</sku>
+    <supplier_sku>WFB "Relic"</supplier_sku>
+    <title>“Relic” WaterFall Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RPB_Bat-Race</sku>
+    <supplier_sku>RPB_Bat Race</supplier_sku>
+    <title>“Bat Race” Ripple Bass</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-“Steampunk”</sku>
+    <supplier_sku>CH “Steampunk”</supplier_sku>
+    <title>“Steampunk” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-PF-“Relic”</sku>
+    <supplier_sku>PF “Relic”</supplier_sku>
+    <title>“Relic” Pink Flow</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>1049.00</regular_price>
+    <current_price>891.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RTB2_BLEM</sku>
+    <supplier_sku>RTB2_BLEM</supplier_sku>
+    <title>Rattler Bass B-Stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>219.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-OCN-"Kid-Bull"</sku>
+    <supplier_sku>OCN "Kid Bull"</supplier_sku>
+    <title>"Kid Bull" Octaurus NOS</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>429.00</regular_price>
+    <current_price>364.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OCN-ACH</sku>
+    <supplier_sku>OCN ACH</supplier_sku>
+    <title>“Achenbach” Octaurus NOS</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>429.00</regular_price>
+    <current_price>364.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC-ACH</sku>
+    <supplier_sku>OC ACH</supplier_sku>
+    <title>“Achenbach” Octaurus</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_S-ACH</sku>
+    <supplier_sku>TSHDL_S ACH</supplier_sku>
+    <title>“Achenbach” Delay Llama / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_M-ACH</sku>
+    <supplier_sku>TSHDL_M ACH</supplier_sku>
+    <title>“Achenbach” Delay Llama / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_L-ACH</sku>
+    <supplier_sku>TSHDL_L ACH</supplier_sku>
+    <title>“Achenbach” Delay Llama / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_XL-ACH</sku>
+    <supplier_sku>TSHDL_XL ACH</supplier_sku>
+    <title>“Achenbach” Delay Llama / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHDL_2XL-ACH</sku>
+    <supplier_sku>TSHDL_2XL ACH</supplier_sku>
+    <title>“Achenbach” Delay Llama / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHTD_S-ACH</sku>
+    <supplier_sku>TSHTD_S ACH</supplier_sku>
+    <title>“Achenbach” Tubedreamer / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHTD_M-ACH</sku>
+    <supplier_sku>TSHTD_M ACH</supplier_sku>
+    <title>“Achenbach” Tubedreamer / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHTD_L-ACH</sku>
+    <supplier_sku>TSHTD_L ACH</supplier_sku>
+    <title>“Achenbach” Tubedreamer / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHTD_XL-ACH</sku>
+    <supplier_sku>TSHTD_XL ACH</supplier_sku>
+    <title>“Achenbach” Tubedreamer / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHTD_2XL-ACH</sku>
+    <supplier_sku>TSHTD_2XL ACH</supplier_sku>
+    <title>“Achenbach” Tubedreamer / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRV_S-ACH</sku>
+    <supplier_sku>TSHRV_S ACH</supplier_sku>
+    <title>“Achenbach” RetroVibe / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRV_M-ACH</sku>
+    <supplier_sku>TSHRV_M ACH</supplier_sku>
+    <title>“Achenbach” RetroVibe / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRV_L-ACH</sku>
+    <supplier_sku>TSHRV_L ACH</supplier_sku>
+    <title>“Achenbach” RetroVibe / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRV_XL-ACH</sku>
+    <supplier_sku>TSHRV_XL ACH</supplier_sku>
+    <title>“Achenbach” RetroVibe / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRV_2XL-ACH</sku>
+    <supplier_sku>TSHRV_2XL ACH</supplier_sku>
+    <title>“Achenbach” RetroVibe / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_S-ACH</sku>
+    <supplier_sku>TSHRS_S ACH</supplier_sku>
+    <title>“Achenbach” Rooster / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_M-ACH</sku>
+    <supplier_sku>TSHRS_M ACH</supplier_sku>
+    <title>“Achenbach” Rooster / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_L-ACH</sku>
+    <supplier_sku>TSHRS_L ACH</supplier_sku>
+    <title>“Achenbach” Rooster / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_XL-ACH</sku>
+    <supplier_sku>TSHRS_XL ACH</supplier_sku>
+    <title>“Achenbach” Rooster / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHRS_2XL-ACH</sku>
+    <supplier_sku>TSHRS_2XL ACH</supplier_sku>
+    <title>“Achenbach” Rooster / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM-"Cactus-Totem"</sku>
+    <supplier_sku>HM "Cactus Totem"</supplier_sku>
+    <title>"Cactus Totem" Harmonious Monk</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RM-"Lunar-Muck"</sku>
+    <supplier_sku>RM "Lunar Muck"</supplier_sku>
+    <title>"Lunar Muck" Red Muck mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RP-"Moon-Soup"</sku>
+    <supplier_sku>RP "Moon Soup"</supplier_sku>
+    <title>"Moon Soup" Ripple</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF-“Stalagmite-Prince”</sku>
+    <supplier_sku>WF “Stalagmite Prince”</supplier_sku>
+    <title>“Stalagmite Prince” WaterFall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-“Amethyst”</sku>
+    <supplier_sku>CH “Amethyst”</supplier_sku>
+    <title>“Amethyst” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-HM-"Arachnid"</sku>
+    <supplier_sku>HM "Arachnid"</supplier_sku>
+    <title>"Arachnid" Harmonious Monk</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>389.00</regular_price>
+    <current_price>330.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS-“Bad-TV”</sku>
+    <supplier_sku>FPS “Bad TV”</supplier_sku>
+    <title>“Bad TV” Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-"Bulbotron"</sku>
+    <supplier_sku>DD "Bulbotron"</supplier_sku>
+    <title>"Bulbotron" Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-LD-"Curious-Eye"</sku>
+    <supplier_sku>LD "Curious Eye"</supplier_sku>
+    <title>"Curious Eye" Lucydreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC-"Hairy"</sku>
+    <supplier_sku>OC "Hairy"</supplier_sku>
+    <title>"Hairy" Octaurus (Standard)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC-"Jelly-Belly"</sku>
+    <supplier_sku>OC "Jelly Belly"</supplier_sku>
+    <title>"Jelly Belly" Octaurus (Standard)</title>
+    <available>0</available>
+    <qty>0</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DS-“Lunar-Trails”</sku>
+    <supplier_sku>DS “Lunar Trails”</supplier_sku>
+    <title>“Lunar Trails” Dyna-ssoR</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-"Mosquito"</sku>
+    <supplier_sku>DD "Mosquito"</supplier_sku>
+    <title>"Mosquito" Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT-"Ophis"</sku>
+    <supplier_sku>RT "Ophis"</supplier_sku>
+    <title>"Ophis" Rattler mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF-“Spookful”</sku>
+    <supplier_sku>WF “Spookful”</supplier_sku>
+    <title>“Spookful” WaterFall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-"Sticky-Icky"</sku>
+    <supplier_sku>DD "Sticky Icky"</supplier_sku>
+    <title>"Sticky Icky" Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-LD-"Superior"</sku>
+    <supplier_sku>LD "Superior"</supplier_sku>
+    <title>"Superior" Lucydreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-“Tetris”</sku>
+    <supplier_sku>CH “Tetris”</supplier_sku>
+    <title>“Tetris” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DD-"Tree-Of-Life"</sku>
+    <supplier_sku>DD "Tree Of Life"</supplier_sku>
+    <title>"Tree Of Life" Double Dreamer</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>439.00</regular_price>
+    <current_price>373.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-DLX-"Tutti-Frutti"</sku>
+    <supplier_sku>DLX "Tutti Frutti"</supplier_sku>
+    <title>"Tutti Frutti" Delay Llama XTREME</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>499.00</regular_price>
+    <current_price>424.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT-"Batkin"</sku>
+    <supplier_sku>RT "Batkin"</supplier_sku>
+    <title>"Batkin" Rattler mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-CH-“Bliss!”</sku>
+    <supplier_sku>CH “Bliss!”</supplier_sku>
+    <title>“Bliss!” Chill</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DLX-"Eye-in-the-Sky"</sku>
+    <supplier_sku>DLX "Eye in the Sky"</supplier_sku>
+    <title>"Eye in the Sky" Delay Llama XTREME</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>499.00</regular_price>
+    <current_price>424.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS-“Black-Data”</sku>
+    <supplier_sku>FPS “Black Data”</supplier_sku>
+    <title>“Black Data” Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-PF-"Evil-Flow"</sku>
+    <supplier_sku>PF "Evil Flow"</supplier_sku>
+    <title>"Evil Flow" Pink Flow</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>1049.00</regular_price>
+    <current_price>891.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-DL_BLEM</sku>
+    <supplier_sku>DL_BLEM</supplier_sku>
+    <title>Delay Llama B-Stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>299.00</regular_price>
+    <current_price>254.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_S-ACH</sku>
+    <supplier_sku>TSHER_S ACH</supplier_sku>
+    <title>“Achenbach” Eureka / S</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_M-ACH</sku>
+    <supplier_sku>TSHER_M ACH</supplier_sku>
+    <title>“Achenbach” Eureka / M</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_L-ACH</sku>
+    <supplier_sku>TSHER_L ACH</supplier_sku>
+    <title>“Achenbach” Eureka / L</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_XL-ACH</sku>
+    <supplier_sku>TSHER_XL ACH</supplier_sku>
+    <title>“Achenbach” Eureka / XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TSHER_2XL-ACH</sku>
+    <supplier_sku>TSHER_2XL ACH</supplier_sku>
+    <title>“Achenbach” Eureka / 2XL</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>30.00</regular_price>
+    <current_price>30.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV4-"Paths"</sku>
+    <supplier_sku>RV4 "Paths"</supplier_sku>
+    <title>"Paths" RetroVibe mk.4</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>458.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS-"Mandala"</sku>
+    <supplier_sku>FPS "Mandala"</supplier_sku>
+    <title>“Mandala” Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RP-"Blue-Dragon"</sku>
+    <supplier_sku>RP "Blue Dragon"</supplier_sku>
+    <title>"Blue Dragon" Ripple</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER-"Triocolore"</sku>
+    <supplier_sku>ER "Triocolore"</supplier_sku>
+    <title>"Triocolore" Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-BM-"Evil-Green"</sku>
+    <supplier_sku>BM "Evil Green"</supplier_sku>
+    <title>“Evil Green” Boomster mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RT2-"Monterey"</sku>
+    <supplier_sku>RT2 "Monterey"</supplier_sku>
+    <title>"Monterey" Rattler mk.2</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-OC-"Dead-in-the-Water"</sku>
+    <supplier_sku>OC "Dead in the Water"</supplier_sku>
+    <title>"Dead in the Water" Octaurus (Standard)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-WF-"Poison-View"</sku>
+    <supplier_sku>WF "Poison View"</supplier_sku>
+    <title>“Poison View” WaterFall</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>369.00</regular_price>
+    <current_price>313.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RP-"Concentric"</sku>
+    <supplier_sku>RP "Concentric"</supplier_sku>
+    <title>"Concentric" Ripple</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>309.00</regular_price>
+    <current_price>262.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-ER-"Silver-Sky"</sku>
+    <supplier_sku>ER "Silver Sky"</supplier_sku>
+    <title>"Silver Sky" Eureka!</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>339.00</regular_price>
+    <current_price>288.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-FPS-"Shards"</sku>
+    <supplier_sku>FPS "Shards"</supplier_sku>
+    <title>“Shards” Fuzz Phrase Si</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>349.00</regular_price>
+    <current_price>296.65</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV4-"Camper"</sku>
+    <supplier_sku>RV4 "Camper"</supplier_sku>
+    <title>"Camper" RetroVibe mk.4</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>458.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV4-"Fishbone"</sku>
+    <supplier_sku>RV4 "Fishbone"</supplier_sku>
+    <title>"Fishbone" RetroVibe mk.4</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>458.15</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV4-"Pink-Eye"</sku>
+    <supplier_sku>RV4 "Pink Eye"</supplier_sku>
+    <title>"Pink Eye" RetroVibe mk.4</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>539.00</regular_price>
+    <current_price>458.15</current_price>
+  </item>
+</products>
