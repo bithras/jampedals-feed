@@ -1,0 +1,4 @@
+test/
+*.csv
+build_lists.py
+__pycache__/

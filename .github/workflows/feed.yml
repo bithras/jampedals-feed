@@ -1,0 +1,29 @@
+name: JAM Pedals feed
+
+on:
+  schedule:
+    - cron: "15 3 * * *"   # daily 03:15 UTC (05:15 Athens winter), before Xtento picks it up
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build XML
+        run: python jam_feed.py
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          git config user.name "bithras"
+          git config user.email "19568701+bithras@users.noreply.github.com"
+          git add docs/jampedals.xml
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Update JAM Pedals feed"
+          git push
