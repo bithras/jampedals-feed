@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-11-26T13:45:47Z" count="327">
+<products source="jampedals.com" generated="2026-11-27T12:13:30Z" count="326">
   <item>
     <sku>JAM-WFB_BLEM</sku>
     <supplier_sku>WFB_BLEM</supplier_sku>
@@ -26,15 +26,6 @@
     <qty>5</qty>
     <regular_price>349.00</regular_price>
     <current_price>296.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-HM-"Monterey"</sku>
-    <supplier_sku>HM "Monterey"</supplier_sku>
-    <title>"Monterey" Harmonious Monk</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
   </item>
   <item>
     <sku>JAM-RT-LTD-"Monterey"</sku>
@@ -1822,8 +1813,8 @@
     <sku>JAM-DLX-ACH</sku>
     <supplier_sku>DLX ACH</supplier_sku>
     <title>“Achenbach multi-head” Delay Llama XTREME</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>499.00</regular_price>
     <current_price>424.15</current_price>
   </item>
@@ -2209,8 +2200,8 @@
     <sku>JAM-RM_Noufaro</sku>
     <supplier_sku>RM_Noufaro</supplier_sku>
     <title>“Noufaro” Red Muck mk.2</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>349.00</regular_price>
     <current_price>296.65</current_price>
   </item>
@@ -2281,8 +2272,8 @@
     <sku>JAM-RMB_Brown</sku>
     <supplier_sku>RMB_Brown</supplier_sku>
     <title>“Brown” Red Muck Bass</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>349.00</regular_price>
     <current_price>296.65</current_price>
   </item>
