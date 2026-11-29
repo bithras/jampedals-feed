@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-11-28T11:41:45Z" count="323">
+<products source="jampedals.com" generated="2026-11-29T11:53:27Z" count="321">
   <item>
     <sku>JAM-WFB_BLEM</sku>
     <supplier_sku>WFB_BLEM</supplier_sku>
@@ -37,15 +37,6 @@
     <current_price>539.00</current_price>
   </item>
   <item>
-    <sku>JAM-RV-"Monterey"</sku>
-    <supplier_sku>RV "Monterey"</supplier_sku>
-    <title>"Monterey" RetroVibe mk.4</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>539.00</regular_price>
-    <current_price>458.15</current_price>
-  </item>
-  <item>
     <sku>JAM-DS-"Shards"</sku>
     <supplier_sku>DS "Shards"</supplier_sku>
     <title>“Shards” Dyna-ssoR</title>
@@ -80,15 +71,6 @@
     <qty>5</qty>
     <regular_price>369.00</regular_price>
     <current_price>313.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-DS-"Skeletal"</sku>
-    <supplier_sku>DS "Skeletal"</supplier_sku>
-    <title>“Skeletal” Dyna-ssoR</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
   </item>
   <item>
     <sku>JAM-CH-"Fluer"</sku>
