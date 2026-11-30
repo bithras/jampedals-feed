@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-11-29T11:53:27Z" count="321">
+<products source="jampedals.com" generated="2026-11-30T13:34:35Z" count="318">
   <item>
     <sku>JAM-WFB_BLEM</sku>
     <supplier_sku>WFB_BLEM</supplier_sku>
@@ -2053,15 +2053,6 @@
     <current_price>599.00</current_price>
   </item>
   <item>
-    <sku>JAM-OC_White-Night</sku>
-    <supplier_sku>OC_White Night</supplier_sku>
-    <title>“White Night” Octaurus (Standard)</title>
-    <available>0</available>
-    <qty>0</qty>
-    <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
-  </item>
-  <item>
     <sku>JAM-OC_Bullushka</sku>
     <supplier_sku>OC_Bullushka</supplier_sku>
     <title>“Bullushka” Octaurus (Standard)</title>
@@ -2177,15 +2168,6 @@
     <qty>5</qty>
     <regular_price>309.00</regular_price>
     <current_price>262.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-RPF_Blue-Herd</sku>
-    <supplier_sku>RPF_Blue Herd</supplier_sku>
-    <title>“Blue Herd” Ripply Fall</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>479.00</regular_price>
-    <current_price>407.15</current_price>
   </item>
   <item>
     <sku>JAM-SG-“Relic”</sku>
@@ -2656,15 +2638,6 @@
     <current_price>373.15</current_price>
   </item>
   <item>
-    <sku>JAM-DLX-"Tutti-Frutti"</sku>
-    <supplier_sku>DLX "Tutti Frutti"</supplier_sku>
-    <title>"Tutti Frutti" Delay Llama XTREME</title>
-    <available>0</available>
-    <qty>0</qty>
-    <regular_price>499.00</regular_price>
-    <current_price>424.15</current_price>
-  </item>
-  <item>
     <sku>JAM-RT-"Batkin"</sku>
     <supplier_sku>RT "Batkin"</supplier_sku>
     <title>"Batkin" Rattler mk.2</title>
@@ -2704,8 +2677,8 @@
     <sku>JAM-PF-"Evil-Flow"</sku>
     <supplier_sku>PF "Evil Flow"</supplier_sku>
     <title>"Evil Flow" Pink Flow</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>1049.00</regular_price>
     <current_price>891.65</current_price>
   </item>
