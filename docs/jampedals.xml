@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-11-30T13:34:35Z" count="318">
+<products source="jampedals.com" generated="2026-12-01T20:58:59Z" count="317">
+  <item>
+    <sku>JAM-WH_BLEM</sku>
+    <supplier_sku>WH_BLEM</supplier_sku>
+    <title>Wahcko B-stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>379.00</regular_price>
+    <current_price>324.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-RV4-BLEM</sku>
+    <supplier_sku>RV4 BLEM</supplier_sku>
+    <title>Retrovibe B-Stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>449.00</regular_price>
+    <current_price>389.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-KN_BLEM</sku>
+    <supplier_sku>KN_BLEM</supplier_sku>
+    <title>Koch Ness Monster B-stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>799.00</regular_price>
+    <current_price>679.00</current_price>
+  </item>
   <item>
     <sku>JAM-WFB_BLEM</sku>
     <supplier_sku>WFB_BLEM</supplier_sku>
@@ -17,15 +44,6 @@
     <qty>5</qty>
     <regular_price>689.00</regular_price>
     <current_price>689.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-TD-"Lady-Eye"</sku>
-    <supplier_sku>TD "Lady Eye"</supplier_sku>
-    <title>“Lady Eye” Tubedreamer</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
   </item>
   <item>
     <sku>JAM-RT-LTD-"Monterey"</sku>
@@ -80,15 +98,6 @@
     <qty>5</qty>
     <regular_price>309.00</regular_price>
     <current_price>262.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-PF-"Neon-Nights"</sku>
-    <supplier_sku>PF "Neon Nights"</supplier_sku>
-    <title>“Neon Nights” Pink Flow</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>1049.00</regular_price>
-    <current_price>891.65</current_price>
   </item>
   <item>
     <sku>JAM-HM-"SubLime"</sku>
@@ -2143,15 +2152,6 @@
     <current_price>891.65</current_price>
   </item>
   <item>
-    <sku>JAM-LD_Campfire</sku>
-    <supplier_sku>LD_Campfire</supplier_sku>
-    <title>“Campfire” Lucydreamer</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
-  </item>
-  <item>
     <sku>JAM-RM_White-Mountaintops</sku>
     <supplier_sku>RM_White Mountaintops</supplier_sku>
     <title>“White Mountaintops” Red Muck mk.2</title>
@@ -2672,15 +2672,6 @@
     <qty>5</qty>
     <regular_price>349.00</regular_price>
     <current_price>296.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-PF-"Evil-Flow"</sku>
-    <supplier_sku>PF "Evil Flow"</supplier_sku>
-    <title>"Evil Flow" Pink Flow</title>
-    <available>0</available>
-    <qty>0</qty>
-    <regular_price>1049.00</regular_price>
-    <current_price>891.65</current_price>
   </item>
   <item>
     <sku>JAM-DL_BLEM</sku>
