@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-01T20:58:59Z" count="317">
+<products source="jampedals.com" generated="2026-12-03T02:11:03Z" count="315">
   <item>
     <sku>JAM-WH_BLEM</sku>
     <supplier_sku>WH_BLEM</supplier_sku>
@@ -13,8 +13,8 @@
     <sku>JAM-RV4-BLEM</sku>
     <supplier_sku>RV4 BLEM</supplier_sku>
     <title>Retrovibe B-Stock</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>449.00</regular_price>
     <current_price>389.00</current_price>
   </item>
@@ -61,7 +61,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-DL-"Flavours"</sku>
@@ -70,7 +70,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-DL-"Frozen"</sku>
@@ -79,7 +79,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-WF-"Pointilismus"</sku>
@@ -88,7 +88,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-"Fluer"</sku>
@@ -97,7 +97,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-HM-"SubLime"</sku>
@@ -106,7 +106,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-DL-ACH</sku>
@@ -115,7 +115,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-RTLTD_Inspector-Claws-o</sku>
@@ -169,7 +169,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>499.00</regular_price>
-    <current_price>424.15</current_price>
+    <current_price>499.00</current_price>
   </item>
   <item>
     <sku>JAM-TD-“Astronaut-y”</sku>
@@ -178,7 +178,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-TD-“Blood-Spatter”</sku>
@@ -187,7 +187,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-TD-“Celestial-Window”</sku>
@@ -196,7 +196,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-TD-“Monterey”</sku>
@@ -205,16 +205,16 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-WH2</sku>
     <supplier_sku>WH2</supplier_sku>
     <title>Wahcko</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>379.00</regular_price>
-    <current_price>322.15</current_price>
+    <current_price>379.00</current_price>
   </item>
   <item>
     <sku>JAM-RPB-ACH</sku>
@@ -223,7 +223,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-RPB-“Relic”</sku>
@@ -232,7 +232,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-RTLTD_Lizard-Cream</sku>
@@ -250,7 +250,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-RM-"Relic"</sku>
@@ -259,7 +259,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RTB-"Relic"</sku>
@@ -268,7 +268,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RT2-"Relic"</sku>
@@ -277,7 +277,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RMB-“Relic”</sku>
@@ -286,7 +286,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-TSHHM_S</sku>
@@ -430,7 +430,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-RT2-ACH</sku>
@@ -439,7 +439,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-BM</sku>
@@ -448,7 +448,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-BM-ACH</sku>
@@ -457,7 +457,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DS</sku>
@@ -466,7 +466,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>229.00</regular_price>
-    <current_price>194.65</current_price>
+    <current_price>229.00</current_price>
   </item>
   <item>
     <sku>JAM-DS-ACH</sku>
@@ -475,7 +475,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-TD2</sku>
@@ -484,7 +484,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-LD</sku>
@@ -493,7 +493,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-LD-ACH</sku>
@@ -502,7 +502,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DD</sku>
@@ -511,7 +511,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>339.00</current_price>
   </item>
   <item>
     <sku>JAM-DD-ACH</sku>
@@ -520,7 +520,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>439.00</regular_price>
-    <current_price>373.15</current_price>
+    <current_price>439.00</current_price>
   </item>
   <item>
     <sku>JAM-RT-LTD</sku>
@@ -547,7 +547,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-RM-ACH</sku>
@@ -556,7 +556,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-PF</sku>
@@ -565,7 +565,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>899.00</regular_price>
-    <current_price>764.15</current_price>
+    <current_price>899.00</current_price>
   </item>
   <item>
     <sku>JAM-LDB</sku>
@@ -574,7 +574,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-RTB2</sku>
@@ -583,7 +583,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-RTB2-ACH</sku>
@@ -592,7 +592,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RMB</sku>
@@ -601,7 +601,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-RMB-ACH</sku>
@@ -610,7 +610,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RMB_BLEM</sku>
@@ -628,7 +628,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-KN</sku>
@@ -637,7 +637,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>799.00</regular_price>
-    <current_price>679.15</current_price>
+    <current_price>799.00</current_price>
   </item>
   <item>
     <sku>JAM-KNS</sku>
@@ -655,7 +655,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>299.00</regular_price>
-    <current_price>254.15</current_price>
+    <current_price>299.00</current_price>
   </item>
   <item>
     <sku>JAM-DL</sku>
@@ -664,7 +664,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>299.00</regular_price>
-    <current_price>254.15</current_price>
+    <current_price>299.00</current_price>
   </item>
   <item>
     <sku>JAM-DLX</sku>
@@ -673,7 +673,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>399.00</regular_price>
-    <current_price>339.15</current_price>
+    <current_price>399.00</current_price>
   </item>
   <item>
     <sku>JAM-DLX-ACH_MONO</sku>
@@ -682,7 +682,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>499.00</regular_price>
-    <current_price>424.15</current_price>
+    <current_price>499.00</current_price>
   </item>
   <item>
     <sku>JAM-CTRL</sku>
@@ -691,7 +691,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>129.00</regular_price>
-    <current_price>109.65</current_price>
+    <current_price>129.00</current_price>
   </item>
   <item>
     <sku>JAM-WF</sku>
@@ -700,7 +700,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>279.00</regular_price>
-    <current_price>237.15</current_price>
+    <current_price>279.00</current_price>
   </item>
   <item>
     <sku>JAM-WF-ACH</sku>
@@ -709,7 +709,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-RP</sku>
@@ -718,7 +718,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>229.00</regular_price>
-    <current_price>194.65</current_price>
+    <current_price>229.00</current_price>
   </item>
   <item>
     <sku>JAM-RP-ACH</sku>
@@ -727,7 +727,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-RV4</sku>
@@ -736,7 +736,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>449.00</regular_price>
-    <current_price>381.65</current_price>
+    <current_price>449.00</current_price>
   </item>
   <item>
     <sku>JAM-CH</sku>
@@ -745,7 +745,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>229.00</regular_price>
-    <current_price>194.65</current_price>
+    <current_price>229.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-ACH</sku>
@@ -754,7 +754,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-ER</sku>
@@ -763,7 +763,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-ER-ACH</sku>
@@ -772,7 +772,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>339.00</current_price>
   </item>
   <item>
     <sku>JAM-SG</sku>
@@ -781,7 +781,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>229.00</regular_price>
-    <current_price>194.65</current_price>
+    <current_price>229.00</current_price>
   </item>
   <item>
     <sku>JAM-LDB-ACH</sku>
@@ -790,7 +790,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-WFB</sku>
@@ -799,7 +799,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>279.00</regular_price>
-    <current_price>237.15</current_price>
+    <current_price>279.00</current_price>
   </item>
   <item>
     <sku>JAM-WFB-ACH</sku>
@@ -808,7 +808,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-HMF_MP</sku>
@@ -817,7 +817,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>559.00</regular_price>
-    <current_price>475.15</current_price>
+    <current_price>559.00</current_price>
   </item>
   <item>
     <sku>JAM-TSHREDJ_S</sku>
@@ -1798,7 +1798,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>499.00</regular_price>
-    <current_price>424.15</current_price>
+    <current_price>499.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-ACH</sku>
@@ -1807,7 +1807,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-HM-ACH</sku>
@@ -1816,7 +1816,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-TSHKNOR_S</sku>
@@ -1933,7 +1933,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>339.00</current_price>
   </item>
   <item>
     <sku>JAM-OC</sku>
@@ -1942,7 +1942,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>259.00</regular_price>
-    <current_price>220.15</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-ER_CS_AWMAN</sku>
@@ -1951,7 +1951,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>289.00</regular_price>
-    <current_price>245.65</current_price>
+    <current_price>289.00</current_price>
   </item>
   <item>
     <sku>JAM-BM_MIDAIR</sku>
@@ -1960,7 +1960,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-ER_Lilac-Window_CS</sku>
@@ -1969,7 +1969,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>339.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS_Luminous_CS</sku>
@@ -1978,7 +1978,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DL-"Relic"</sku>
@@ -1987,7 +1987,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-BM-“Relic"</sku>
@@ -1996,7 +1996,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-CH_Summer-Afternoon_CS</sku>
@@ -2005,7 +2005,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-CH_Hand-in-Hand_CS</sku>
@@ -2014,7 +2014,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-“Relic”</sku>
@@ -2023,7 +2023,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-LD-"Relic"</sku>
@@ -2032,7 +2032,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-OC_CS_MARBLING</sku>
@@ -2041,7 +2041,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-SG_CS_SENEGULL</sku>
@@ -2050,7 +2050,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>319.00</regular_price>
-    <current_price>271.15</current_price>
+    <current_price>319.00</current_price>
   </item>
   <item>
     <sku>JAM-FPLB</sku>
@@ -2068,7 +2068,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DL_Craboid</sku>
@@ -2077,7 +2077,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-DLX-“Relic”</sku>
@@ -2086,7 +2086,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>499.00</regular_price>
-    <current_price>424.15</current_price>
+    <current_price>499.00</current_price>
   </item>
   <item>
     <sku>JAM-DD-“Relic”</sku>
@@ -2095,7 +2095,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>439.00</regular_price>
-    <current_price>373.15</current_price>
+    <current_price>439.00</current_price>
   </item>
   <item>
     <sku>JAM-DS-“Relic”</sku>
@@ -2104,7 +2104,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-ER-“Relic”</sku>
@@ -2113,7 +2113,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>339.00</current_price>
   </item>
   <item>
     <sku>JAM-RT_Neurones</sku>
@@ -2122,7 +2122,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-“Relic”</sku>
@@ -2131,7 +2131,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-HM-“Relic”</sku>
@@ -2140,7 +2140,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-KN_Relic</sku>
@@ -2149,7 +2149,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>1049.00</regular_price>
-    <current_price>891.65</current_price>
+    <current_price>1049.00</current_price>
   </item>
   <item>
     <sku>JAM-RM_White-Mountaintops</sku>
@@ -2158,7 +2158,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RP-“Relic”</sku>
@@ -2167,7 +2167,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-SG-“Relic”</sku>
@@ -2176,7 +2176,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>319.00</regular_price>
-    <current_price>271.15</current_price>
+    <current_price>319.00</current_price>
   </item>
   <item>
     <sku>JAM-WF-“Relic”</sku>
@@ -2185,7 +2185,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-CTRL-“Relic”</sku>
@@ -2194,7 +2194,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>219.00</regular_price>
-    <current_price>186.15</current_price>
+    <current_price>219.00</current_price>
   </item>
   <item>
     <sku>JAM-OC_Ultron</sku>
@@ -2203,7 +2203,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>429.00</regular_price>
-    <current_price>364.65</current_price>
+    <current_price>429.00</current_price>
   </item>
   <item>
     <sku>JAM-LDB-“Relic”</sku>
@@ -2212,7 +2212,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-WFB-"Relic"</sku>
@@ -2221,7 +2221,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-RPB_Bat-Race</sku>
@@ -2230,7 +2230,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-“Steampunk”</sku>
@@ -2239,7 +2239,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-PF-“Relic”</sku>
@@ -2248,7 +2248,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>1049.00</regular_price>
-    <current_price>891.65</current_price>
+    <current_price>1049.00</current_price>
   </item>
   <item>
     <sku>JAM-RTB2_BLEM</sku>
@@ -2266,7 +2266,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>429.00</regular_price>
-    <current_price>364.65</current_price>
+    <current_price>429.00</current_price>
   </item>
   <item>
     <sku>JAM-OCN-ACH</sku>
@@ -2275,7 +2275,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>429.00</regular_price>
-    <current_price>364.65</current_price>
+    <current_price>429.00</current_price>
   </item>
   <item>
     <sku>JAM-OC-ACH</sku>
@@ -2284,7 +2284,7 @@
     <available>0</available>
     <qty>0</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-TSHDL_S-ACH</sku>
@@ -2473,7 +2473,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-RM-"Lunar-Muck"</sku>
@@ -2482,7 +2482,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RP-"Moon-Soup"</sku>
@@ -2491,7 +2491,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-WF-“Stalagmite-Prince”</sku>
@@ -2500,7 +2500,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-“Amethyst”</sku>
@@ -2509,7 +2509,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-HM-"Arachnid"</sku>
@@ -2518,7 +2518,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>389.00</regular_price>
-    <current_price>330.65</current_price>
+    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-“Bad-TV”</sku>
@@ -2527,7 +2527,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DD-"Bulbotron"</sku>
@@ -2536,7 +2536,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>439.00</regular_price>
-    <current_price>373.15</current_price>
+    <current_price>439.00</current_price>
   </item>
   <item>
     <sku>JAM-LD-"Curious-Eye"</sku>
@@ -2545,7 +2545,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-OC-"Hairy"</sku>
@@ -2554,16 +2554,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-OC-"Jelly-Belly"</sku>
-    <supplier_sku>OC "Jelly Belly"</supplier_sku>
-    <title>"Jelly Belly" Octaurus (Standard)</title>
-    <available>0</available>
-    <qty>0</qty>
-    <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DS-“Lunar-Trails”</sku>
@@ -2572,7 +2563,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-DD-"Mosquito"</sku>
@@ -2581,7 +2572,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>439.00</regular_price>
-    <current_price>373.15</current_price>
+    <current_price>439.00</current_price>
   </item>
   <item>
     <sku>JAM-RT-"Ophis"</sku>
@@ -2590,7 +2581,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-WF-“Spookful”</sku>
@@ -2599,7 +2590,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-DD-"Sticky-Icky"</sku>
@@ -2608,7 +2599,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>439.00</regular_price>
-    <current_price>373.15</current_price>
+    <current_price>439.00</current_price>
   </item>
   <item>
     <sku>JAM-LD-"Superior"</sku>
@@ -2617,7 +2608,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-“Tetris”</sku>
@@ -2626,7 +2617,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-DD-"Tree-Of-Life"</sku>
@@ -2635,7 +2626,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>439.00</regular_price>
-    <current_price>373.15</current_price>
+    <current_price>439.00</current_price>
   </item>
   <item>
     <sku>JAM-RT-"Batkin"</sku>
@@ -2644,7 +2635,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-“Bliss!”</sku>
@@ -2653,7 +2644,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-DLX-"Eye-in-the-Sky"</sku>
@@ -2662,7 +2653,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>499.00</regular_price>
-    <current_price>424.15</current_price>
+    <current_price>499.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-“Black-Data”</sku>
@@ -2671,7 +2662,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-DL_BLEM</sku>
@@ -2734,7 +2725,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>539.00</regular_price>
-    <current_price>458.15</current_price>
+    <current_price>539.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-"Mandala"</sku>
@@ -2743,7 +2734,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RP-"Blue-Dragon"</sku>
@@ -2752,7 +2743,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-ER-"Triocolore"</sku>
@@ -2761,7 +2752,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>339.00</current_price>
   </item>
   <item>
     <sku>JAM-BM-"Evil-Green"</sku>
@@ -2770,7 +2761,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RT2-"Monterey"</sku>
@@ -2779,7 +2770,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-OC-"Dead-in-the-Water"</sku>
@@ -2788,7 +2779,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-WF-"Poison-View"</sku>
@@ -2797,7 +2788,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>369.00</regular_price>
-    <current_price>313.65</current_price>
+    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-RP-"Concentric"</sku>
@@ -2806,16 +2797,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>309.00</regular_price>
-    <current_price>262.65</current_price>
-  </item>
-  <item>
-    <sku>JAM-ER-"Silver-Sky"</sku>
-    <supplier_sku>ER "Silver Sky"</supplier_sku>
-    <title>"Silver Sky" Eureka!</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>339.00</regular_price>
-    <current_price>288.15</current_price>
+    <current_price>309.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-"Shards"</sku>
@@ -2824,16 +2806,16 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>349.00</regular_price>
-    <current_price>296.65</current_price>
+    <current_price>349.00</current_price>
   </item>
   <item>
     <sku>JAM-RV4-"Camper"</sku>
     <supplier_sku>RV4 "Camper"</supplier_sku>
     <title>"Camper" RetroVibe mk.4</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>539.00</regular_price>
-    <current_price>458.15</current_price>
+    <current_price>539.00</current_price>
   </item>
   <item>
     <sku>JAM-RV4-"Fishbone"</sku>
@@ -2842,7 +2824,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>539.00</regular_price>
-    <current_price>458.15</current_price>
+    <current_price>539.00</current_price>
   </item>
   <item>
     <sku>JAM-RV4-"Pink-Eye"</sku>
@@ -2851,6 +2833,6 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>539.00</regular_price>
-    <current_price>458.15</current_price>
+    <current_price>539.00</current_price>
   </item>
 </products>
