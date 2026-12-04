@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-03T02:11:03Z" count="315">
+<products source="jampedals.com" generated="2026-12-04T04:13:43Z" count="313">
   <item>
-    <sku>JAM-WH_BLEM</sku>
-    <supplier_sku>WH_BLEM</supplier_sku>
-    <title>Wahcko B-stock</title>
+    <sku>JAM-RT2_BLEM</sku>
+    <supplier_sku>RT2_BLEM</supplier_sku>
+    <title>Rattler B-stock</title>
     <available>1</available>
     <qty>5</qty>
-    <regular_price>379.00</regular_price>
-    <current_price>324.00</current_price>
+    <regular_price>259.00</regular_price>
+    <current_price>219.00</current_price>
   </item>
   <item>
-    <sku>JAM-RV4-BLEM</sku>
-    <supplier_sku>RV4 BLEM</supplier_sku>
-    <title>Retrovibe B-Stock</title>
-    <available>0</available>
-    <qty>0</qty>
-    <regular_price>449.00</regular_price>
-    <current_price>389.00</current_price>
+    <sku>JAM-RM_BLEM</sku>
+    <supplier_sku>RM_BLEM</supplier_sku>
+    <title>Red Muck (B-Stock)</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>259.00</regular_price>
+    <current_price>219.00</current_price>
   </item>
   <item>
     <sku>JAM-KN_BLEM</sku>
@@ -2575,15 +2575,6 @@
     <current_price>439.00</current_price>
   </item>
   <item>
-    <sku>JAM-RT-"Ophis"</sku>
-    <supplier_sku>RT "Ophis"</supplier_sku>
-    <title>"Ophis" Rattler mk.2</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>349.00</regular_price>
-    <current_price>349.00</current_price>
-  </item>
-  <item>
     <sku>JAM-WF-“Spookful”</sku>
     <supplier_sku>WF “Spookful”</supplier_sku>
     <title>“Spookful” WaterFall</title>
@@ -2807,15 +2798,6 @@
     <qty>5</qty>
     <regular_price>349.00</regular_price>
     <current_price>349.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-RV4-"Camper"</sku>
-    <supplier_sku>RV4 "Camper"</supplier_sku>
-    <title>"Camper" RetroVibe mk.4</title>
-    <available>0</available>
-    <qty>0</qty>
-    <regular_price>539.00</regular_price>
-    <current_price>539.00</current_price>
   </item>
   <item>
     <sku>JAM-RV4-"Fishbone"</sku>
