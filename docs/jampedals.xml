@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-06T11:50:24Z" count="313">
+<products source="jampedals.com" generated="2026-12-07T13:18:10Z" count="313">
   <item>
     <sku>JAM-RT2_BLEM</sku>
     <supplier_sku>RT2_BLEM</supplier_sku>
@@ -22,8 +22,8 @@
     <sku>JAM-KN_BLEM</sku>
     <supplier_sku>KN_BLEM</supplier_sku>
     <title>Koch Ness Monster B-stock</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>799.00</regular_price>
     <current_price>679.00</current_price>
   </item>
