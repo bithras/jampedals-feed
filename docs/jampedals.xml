@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-08T14:21:36Z" count="311">
+<products source="jampedals.com" generated="2026-12-09T16:37:40Z" count="311">
   <item>
     <sku>JAM-RT2_BLEM</sku>
     <supplier_sku>RT2_BLEM</supplier_sku>
@@ -202,8 +202,8 @@
     <sku>JAM-WH2</sku>
     <supplier_sku>WH2</supplier_sku>
     <title>Wahcko</title>
-    <available>0</available>
-    <qty>0</qty>
+    <available>1</available>
+    <qty>5</qty>
     <regular_price>379.00</regular_price>
     <current_price>379.00</current_price>
   </item>
