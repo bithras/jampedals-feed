@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-09T16:37:40Z" count="311">
+<products source="jampedals.com" generated="2026-12-10T18:05:14Z" count="312">
   <item>
-    <sku>JAM-RT2_BLEM</sku>
-    <supplier_sku>RT2_BLEM</supplier_sku>
-    <title>Rattler B-stock</title>
+    <sku>JAM-ZT</sku>
+    <supplier_sku>ZT</supplier_sku>
+    <title>Zenotron</title>
     <available>1</available>
     <qty>5</qty>
-    <regular_price>259.00</regular_price>
-    <current_price>219.00</current_price>
+    <regular_price>1199.00</regular_price>
+    <current_price>1199.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-TD2_BLEM</sku>
+    <supplier_sku>TD2_BLEM</supplier_sku>
+    <title>Tubedreamer B-Stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>199.00</regular_price>
+    <current_price>169.00</current_price>
   </item>
   <item>
     <sku>JAM-RM_BLEM</sku>
@@ -247,8 +256,8 @@
     <sku>JAM-RM-"Relic"</sku>
     <supplier_sku>RM "Relic"</supplier_sku>
     <title>“Relic” Red Muck</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>349.00</regular_price>
     <current_price>349.00</current_price>
   </item>
