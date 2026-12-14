@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-13T17:35:23Z" count="312">
+<products source="jampedals.com" generated="2026-12-14T19:08:21Z" count="311">
   <item>
     <sku>JAM-ZT</sku>
     <supplier_sku>ZT</supplier_sku>
@@ -8,15 +8,6 @@
     <qty>5</qty>
     <regular_price>1199.00</regular_price>
     <current_price>1199.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-TD2_BLEM</sku>
-    <supplier_sku>TD2_BLEM</supplier_sku>
-    <title>Tubedreamer B-Stock</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>199.00</regular_price>
-    <current_price>169.00</current_price>
   </item>
   <item>
     <sku>JAM-RM_BLEM</sku>
