@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-15T23:00:16Z" count="311">
+<products source="jampedals.com" generated="2026-12-16T14:19:31Z" count="313">
+  <item>
+    <sku>JAM-HM2_BLEM</sku>
+    <supplier_sku>HM2_BLEM</supplier_sku>
+    <title>Harmonious Monk mk.2 B-stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>299.00</regular_price>
+    <current_price>259.00</current_price>
+  </item>
+  <item>
+    <sku>JAM-KN_BLEM</sku>
+    <supplier_sku>KN_BLEM</supplier_sku>
+    <title>Koch Ness Monster B-stock</title>
+    <available>1</available>
+    <qty>5</qty>
+    <regular_price>799.00</regular_price>
+    <current_price>679.00</current_price>
+  </item>
   <item>
     <sku>JAM-ZT</sku>
     <supplier_sku>ZT</supplier_sku>
@@ -2644,7 +2662,7 @@
     <available>1</available>
     <qty>5</qty>
     <regular_price>299.00</regular_price>
-    <current_price>254.00</current_price>
+    <current_price>259.00</current_price>
   </item>
   <item>
     <sku>JAM-TSHER_S-ACH</sku>
