@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-16T14:19:31Z" count="313">
+<products source="jampedals.com" generated="2026-12-17T09:45:14Z" count="311">
   <item>
     <sku>JAM-HM2_BLEM</sku>
     <supplier_sku>HM2_BLEM</supplier_sku>
@@ -71,15 +71,6 @@
     <qty>5</qty>
     <regular_price>309.00</regular_price>
     <current_price>309.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-DL-"Flavours"</sku>
-    <supplier_sku>DL "Flavours"</supplier_sku>
-    <title>“Flavours” Delay Llama mk.3</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>389.00</regular_price>
-    <current_price>389.00</current_price>
   </item>
   <item>
     <sku>JAM-DL-"Frozen"</sku>
@@ -2636,15 +2627,6 @@
     <qty>5</qty>
     <regular_price>309.00</regular_price>
     <current_price>309.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-DLX-"Eye-in-the-Sky"</sku>
-    <supplier_sku>DLX "Eye in the Sky"</supplier_sku>
-    <title>"Eye in the Sky" Delay Llama XTREME</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>499.00</regular_price>
-    <current_price>499.00</current_price>
   </item>
   <item>
     <sku>JAM-FPS-“Black-Data”</sku>
