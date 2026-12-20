@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-19T09:09:41Z" count="311">
+<products source="jampedals.com" generated="2026-12-20T09:19:06Z" count="311">
   <item>
     <sku>JAM-HM2_BLEM</sku>
     <supplier_sku>HM2_BLEM</supplier_sku>
     <title>Harmonious Monk mk.2 B-stock</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>299.00</regular_price>
     <current_price>259.00</current_price>
   </item>
@@ -2704,8 +2704,8 @@
     <sku>JAM-FPS-"Mandala"</sku>
     <supplier_sku>FPS "Mandala"</supplier_sku>
     <title>“Mandala” Fuzz Phrase Si</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>349.00</regular_price>
     <current_price>349.00</current_price>
   </item>
