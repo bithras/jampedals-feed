@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-26T09:53:49Z" count="307">
+<products source="jampedals.com" generated="2026-12-27T10:14:03Z" count="307">
   <item>
     <sku>JAM-ZT</sku>
     <supplier_sku>ZT</supplier_sku>
@@ -2452,8 +2452,8 @@
     <sku>JAM-RP-"Moon-Soup"</sku>
     <supplier_sku>RP "Moon Soup"</supplier_sku>
     <title>"Moon Soup" Ripple</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>309.00</regular_price>
     <current_price>309.00</current_price>
   </item>
@@ -2731,8 +2731,8 @@
     <sku>JAM-RP-"Concentric"</sku>
     <supplier_sku>RP "Concentric"</supplier_sku>
     <title>"Concentric" Ripple</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>309.00</regular_price>
     <current_price>309.00</current_price>
   </item>
@@ -2749,8 +2749,8 @@
     <sku>JAM-RV4-"Fishbone"</sku>
     <supplier_sku>RV4 "Fishbone"</supplier_sku>
     <title>"Fishbone" RetroVibe mk.4</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>539.00</regular_price>
     <current_price>539.00</current_price>
   </item>
