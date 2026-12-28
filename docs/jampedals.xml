@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-27T10:14:03Z" count="307">
+<products source="jampedals.com" generated="2026-12-28T11:24:18Z" count="306">
   <item>
     <sku>JAM-ZT</sku>
     <supplier_sku>ZT</supplier_sku>
@@ -13,8 +13,8 @@
     <sku>JAM-RM_BLEM</sku>
     <supplier_sku>RM_BLEM</supplier_sku>
     <title>Red Muck (B-Stock)</title>
-    <available>1</available>
-    <qty>5</qty>
+    <available>0</available>
+    <qty>0</qty>
     <regular_price>259.00</regular_price>
     <current_price>219.00</current_price>
   </item>
@@ -53,15 +53,6 @@
     <qty>5</qty>
     <regular_price>389.00</regular_price>
     <current_price>389.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-WF-"Pointilismus"</sku>
-    <supplier_sku>WF "Pointilismus"</supplier_sku>
-    <title>“Pointilismus” WaterFall</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>369.00</regular_price>
-    <current_price>369.00</current_price>
   </item>
   <item>
     <sku>JAM-CH-"Fluer"</sku>
