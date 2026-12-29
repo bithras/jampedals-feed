@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products source="jampedals.com" generated="2026-12-28T11:24:18Z" count="306">
+<products source="jampedals.com" generated="2026-12-29T10:55:22Z" count="305">
   <item>
     <sku>JAM-ZT</sku>
     <supplier_sku>ZT</supplier_sku>
@@ -1876,15 +1876,6 @@
     <sku>JAM-TSHKNBL_2XL</sku>
     <supplier_sku>TSHKNBL_2XL</supplier_sku>
     <title>Koch Ness Monster (BL) / 2XL</title>
-    <available>1</available>
-    <qty>5</qty>
-    <regular_price>25.00</regular_price>
-    <current_price>25.00</current_price>
-  </item>
-  <item>
-    <sku>JAM-TSHKNBL</sku>
-    <supplier_sku>TSHKNBL</supplier_sku>
-    <title>Koch Ness Monster (BL) / 3XL</title>
     <available>1</available>
     <qty>5</qty>
     <regular_price>25.00</regular_price>
